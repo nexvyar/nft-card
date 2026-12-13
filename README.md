@@ -31,8 +31,7 @@ Users should be able to:
 
 ### Links
 
-- Solution URL: [Add solution URL](YOUR_SOLUTION_URL)
-- Live Site URL: [Add live site URL](YOUR_LIVE_SITE_URL)
+- Live Site URL: [https://nexvyar.github.io/nft-card/](https://nexvyar.github.io/nft-card/)
 
 ## My process
 
