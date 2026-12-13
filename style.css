@@ -1,0 +1,147 @@
+
+/*@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&family=Space+Mono:ital,wght@0,400;0,700;1,400;1,700&display=swap'); */
+
+:root {
+    /* Primary */
+    --blue500: rgba(142, 172, 211, 1);
+    --cyan400: rgba(0, 255, 247, 1);
+
+    /* Neutral */
+    --blue950: rgba(13, 25, 43, 1);
+    --blue900: rgba(20, 37, 61, 1);
+    --blue800: rgba(47, 65, 83, 1);
+    --white: rgba(255, 255, 255, 1);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    padding: 1.5rem;
+    background: var(--blue950);
+    font-family: "Outfit", sans-serif;
+}
+
+main {
+    background-color: var(--blue900);
+    padding: 2rem;
+    border-radius: 1rem;
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    max-width: 30rem;
+    box-shadow: 0 0 5px var(--blue500);
+}
+
+.image {
+    border-radius: 0.8rem;
+    overflow: hidden;
+    position: relative;
+    width: 100%;
+    cursor: pointer;
+}
+
+.image > img {
+    display: block;
+    width: 100%;
+}
+
+.image div {
+    position: absolute;
+    inset: 0;
+    background-color: var(--cyan400);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+
+.image:hover div,
+.image:focus-within div {
+    opacity: 0.5;
+}
+
+.image:hover div img{
+    opacity: 1;
+}
+
+h1 {
+    font-size: 1.5rem;
+    margin: 1.5rem 0 0.5rem;
+    letter-spacing: 1px;
+    color: var(--white);
+}
+
+.intro-text {
+    font-size: 1rem;
+    line-height: 1.5;
+    color: var(--blue500);
+    margin-bottom: 1.5rem;
+}
+
+.nft-details {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1rem;
+    border-bottom: 2px solid var(--blue800);
+    margin-bottom: 0.5rem;
+    padding-bottom: 1.5rem;
+}
+
+.nft-details p {
+    font-size: 1rem;
+    line-height: 1.5;
+    display: flex;
+    align-items: center;
+}
+
+.nft-details p img {
+    margin-right: 0.5rem;
+    width: 20px;
+}
+
+.nft-details p:first-child {
+    color: var(--cyan400);
+}
+
+.nft-details p:last-child {
+    color: var(--blue500);
+}
+
+.creator {
+    display: flex;
+    align-items: center;
+    margin: 1.5rem 0 0.5rem;
+    gap: 1rem;
+}
+
+.creator img {
+    width: 40px;
+    height: 40px;
+    border: 2px solid var(--white);
+    border-radius: 50%;
+}
+
+.creator p {
+    color: var(--blue500);
+}
+
+.creator p span {
+    color: var(--white);
+    font-size: 1rem;
+    letter-spacing: 1px;
+}
+
+h1:hover, .creator p span:hover{
+    color: var(--cyan400);
+    cursor: pointer;
+}
